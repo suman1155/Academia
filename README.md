@@ -181,7 +181,7 @@ curl -X POST http://localhost:5000/api/reset-db
 
 ## 📄 License
 
-Add your license here (for example, MIT).
+Me
 
 ---
 
