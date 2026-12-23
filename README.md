@@ -3,7 +3,7 @@
 A unified, AI-powered platform where **students, colleges, and companies read from and write to the same live dataset**, turning campus recruitment into a continuous, self-correcting loop.
 
 > **Note:** This is a full-stack app (React + Express). Opening `index.html` directly in the browser will **not** work. Follow the steps below to run it locally.
-
+url:https://academia.suamndev1155.workers.dev
 ---
 
 ## 📸 What You Will See
